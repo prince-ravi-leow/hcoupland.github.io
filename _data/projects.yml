@@ -1,0 +1,26 @@
+- id: dive-in
+  url: /work/dive-in.html
+  title: Dive-In 48 KBH Filmmaking Marathon
+  medium: Short film
+  role: Writer, Director
+  summary: A short film made in 48 hours for the Dive-In filmmaking marathon in Copenhagen.
+  image: dive-in
+  alt: Film poster showing two characters in a red- and green-lit room
+  height: 928
+  next: creative
+- id: creative
+  url: /work/creative.html
+  title: Creative
+  role: Photography, Painting, Sketch
+  image: hands
+  alt: Two open palms covered in multicoloured paint
+  height: 1390
+  next: vision
+- id: vision
+  url: /work/vision.html
+  title: Vision
+  role: Writing
+  image: dance
+  alt: A dancer with outstretched arms in a black-and-white photograph
+  height: 573
+  next: dive-in

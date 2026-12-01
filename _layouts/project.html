@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{% assign project = site.data.projects | where: 'id', page.project | first %}
+{% assign next_project = site.data.projects | where: 'id', project.next | first %}
+
+<a class="back-link" href="{{ '/' | relative_url }}#work"><span aria-hidden="true">←</span> All work</a>
+<header class="project-header">
+  {% if project.medium %}<p class="eyebrow">{{ project.medium }}</p>{% endif %}
+  <h1>{{ project.title }}</h1>
+  <p class="page-lead">{{ project.role }}</p>
+</header>
+<div class="project-image project-image-{{ project.id }}">
+  {% include responsive-image.html image=project.image height=project.height alt=project.alt sizes="(max-width: 820px) calc(100vw - 32px), 780px" %}
+</div>
+
+{{ content }}
+
+<nav class="next-work" aria-label="Project navigation">
+  <a href="{{ next_project.url | relative_url }}">
+    <div>
+      <p class="eyebrow">Next project</p>
+      <p class="next-title">{{ next_project.title }}</p>
+    </div>
+    <span class="work-arrow" aria-hidden="true">→</span>
+  </a>
+</nav>

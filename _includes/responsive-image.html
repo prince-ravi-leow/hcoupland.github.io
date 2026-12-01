@@ -1,0 +1,7 @@
+{%- assign stem = include.image | prepend: '/images/' | relative_url -%}
+{%- assign widths = include.widths | default: '500,800,1080,1600,2000,2400' | split: ',' -%}
+<img src="{{ stem }}-1080.jpg"
+  srcset="{% for width in widths %}{{ stem }}-{{ width }}.jpg {{ width }}w{% unless forloop.last %}, {% endunless %}{% endfor %}"
+  sizes="{{ include.sizes }}"
+  width="1080" height="{{ include.height }}"
+  alt="{{ include.alt | escape }}"{% if include.lazy %} loading="lazy"{% endif %} decoding="async">
