@@ -1,26 +1,17 @@
-<article class="work-card{% if include.featured %} work-card-featured{% endif %}">
+<article class="work-card">
   <a href="{{ include.project.url | relative_url }}" class="work-card-link">
     <div class="work-card-image work-card-image-{{ include.project.id }}">
-      {% if include.featured %}
-        {% assign sizes = '(max-width: 720px) calc(100vw - 32px), (max-width: 1240px) 57vw, 684px' %}
+      {% if include.project.id == 'dive-in' %}
+        {% assign sizes = '(max-width: 720px) calc(100vw - 2rem), (max-width: 1143px) 49vw, 35rem' %}
       {% else %}
-        {% assign sizes = '(max-width: 720px) calc(100vw - 32px), (max-width: 1240px) 48vw, 588px' %}
+        {% assign sizes = '(max-width: 720px) calc(100vw - 2rem), (max-width: 1248px) 92vw, 72rem' %}
       {% endif %}
       {% include responsive-image.html image=include.project.image height=include.project.height alt="" sizes=sizes lazy=true %}
     </div>
     <div class="work-card-text">
-      {% unless include.featured %}
-        <span class="work-arrow" aria-hidden="true">→</span>
-      {% endunless %}
-      {% if include.project.medium %}
-        <p class="eyebrow">{{ include.project.medium }}</p>
-      {% endif %}
       <h3>{{ include.project.title }}</h3>
       <p class="muted">{{ include.project.role }}</p>
-      {% if include.featured %}
-        <p class="work-summary">{{ include.project.summary }}</p>
-        <span class="text-action">View project <span aria-hidden="true">→</span></span>
-      {% endif %}
     </div>
+    <span class="work-arrow" aria-hidden="true">→</span>
   </a>
 </article>

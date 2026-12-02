@@ -1,34 +1,41 @@
 ---
 layout: default
 title: About
-description: About Helen Coupland, creative director and filmmaker based in London, UK.
+permalink: /about.html
+description: "I am a creative director and filmmaker based in Copenhagen, Denmark."
 ---
-<header class="about-intro">
-  <div>
-    <h1>About</h1>
-    <p class="page-lead">I am a creative director and filmmaker based in London, UK.</p>
-    <p>I have a passion for storytelling and visual aesthetics, and I love to create compelling narratives that resonate with audiences. My work spans across various genres and formats, including commercials, music videos, and short films.</p>
-    <a class="text-action" href="{{ '/contact.html' | relative_url }}">Get in touch <span aria-hidden="true">→</span></a>
-  </div>
-  <div class="about-photo">
-    {% include responsive-image.html image="about-header" height=637 alt="A portrait under blue and yellow light" sizes="(max-width: 720px) calc(100vw - 32px), 540px" %}
-  </div>
-</header>
+<div class="about-page">
+  <h1 class="visually-hidden">About Helen Coupland</h1>
+  <section class="about-intro" aria-label="About Helen Coupland">
+    <div class="about-photo">
+      {% include responsive-image.html image="about-header" height=637 alt="A portrait under blue and yellow light"
+      sizes="(max-width: 720px) calc(100vw - 2rem), (max-width: 1248px) 92vw, 72rem" %}
+    </div>
+    <p class="page-lead about-bio">{{ site.data.about.intro | escape }} {{ site.data.about.detail | escape }}</p>
+  </section>
 
-<section class="about-awards" aria-labelledby="awards-title">
-  <h2 id="awards-title">Awards</h2>
-  <ul class="award-list">
-    <li>
-      <h3>Best Cinematography</h3>
-      <p>LuminaFest <span aria-hidden="true">·</span> 2024</p>
-    </li>
-    <li>
-      <h3>Best Super Shot</h3>
-      <p>Cinemagic Showcase <span aria-hidden="true">·</span> 2022</p>
-    </li>
-    <li>
-      <h3>Best Under 10 Min Film</h3>
-      <p>Reel Reverie Festival <span aria-hidden="true">·</span> 2018</p>
-    </li>
-  </ul>
-</section>
+  <section class="about-awards" aria-labelledby="awards-title">
+    <h2 class="awards-heading" id="awards-title">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M7 3h10v6a5 5 0 0 1-10 0V3Z" />
+        <path d="M7 5H3v2a4 4 0 0 0 4 4m10-6h4v2a4 4 0 0 1-4 4M12 14v5m-4 2h8m-6-2h4" />
+      </svg>
+      Awards
+    </h2>
+    <ul class="award-list">
+      <li>
+        <h3>Best Cinematography</h3>
+        <p>LuminaFest <span aria-hidden="true">·</span> 2024</p>
+      </li>
+      <li>
+        <h3>Best Super Shot</h3>
+        <p>Cinemagic Showcase <span aria-hidden="true">·</span> 2022</p>
+      </li>
+      <li>
+        <h3>Best Under 10 Min Film</h3>
+        <p>Reel Reverie Festival <span aria-hidden="true">·</span> 2018</p>
+      </li>
+    </ul>
+  </section>
+</div>

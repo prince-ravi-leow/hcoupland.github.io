@@ -1,0 +1,27 @@
+---
+layout: default
+title: Portfolio
+description: Browse Helen Coupland's film, visual art and writing projects.
+---
+<header class="page-header">
+  <h1>Portfolio</h1>
+  <p class="page-lead">Film, visual art and writing.</p>
+</header>
+
+<section class="archive-list" aria-labelledby="archive-title">
+  <h2 id="archive-title" class="visually-hidden">All projects</h2>
+  {% for project in site.data.projects %}
+    <article>
+      <a class="archive-link" href="{{ project.url | relative_url }}">
+        <div class="archive-image work-card-image-{{ project.id }}">
+          {% include responsive-image.html image=project.image height=project.height alt="" sizes="(max-width: 720px) 88px, 150px" %}
+        </div>
+        <div>
+          <h3>{{ project.title }}</h3>
+          <p class="muted">{{ project.role }}</p>
+        </div>
+        <span class="work-arrow" aria-hidden="true">→</span>
+      </a>
+    </article>
+  {% endfor %}
+</section>

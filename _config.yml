@@ -1,13 +1,7 @@
 title: Helen Coupland
-description: Portfolio of Helen Coupland, artist, writer and filmmaker based in London.
 email: helen.coupland@outlook.com
 url: https://hcoupland.github.io
 exclude:
   - Gemfile
   - Gemfile.lock
   - README.txt
-  - contact-form-handler-php
-  - about copy.html
-  - index copy.html
-  - index3.html
-  - index_prev.html

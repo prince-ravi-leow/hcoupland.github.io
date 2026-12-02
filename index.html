@@ -2,34 +2,32 @@
 layout: default
 permalink: /
 ---
-<section class="hero" aria-labelledby="home-title">
-  <div class="hero-photo">
-    {% include responsive-image.html image="avatar" height=1356 alt="Portrait of Helen Coupland" widths="500,800,1080,1600,1920" sizes="(max-width: 720px) calc(100vw - 32px), (max-width: 1240px) 32vw, 390px" %}
-  </div>
-  <div class="hero-content">
-    <p class="eyebrow">Artist, writer &amp; filmmaker</p>
-    <h1 id="home-title">Helen Coupland</h1>
-    <p class="page-lead">I’m a creative director and filmmaker based in London, working across short films, music videos and commercials.</p>
-    <div class="actions">
-      <a class="button button-primary" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
-      <a class="button button-secondary" href="{{ '/about.html' | relative_url }}">About me <span aria-hidden="true">→</span></a>
+<section class="hero-frame" aria-labelledby="home-title">
+  <div class="hero">
+    <div class="hero-photo">
+      {% include responsive-image.html image="avatar" height=1356 alt="Portrait of Helen Coupland"
+      widths="500,800,1080,1600,1920" sizes="(max-width: 720px) calc(100vw - 32px), (max-width: 1184px) 27vw, 315px" %}
+    </div>
+    <div class="hero-content">
+      <h1 id="home-title">Helen Coupland</h1>
+      <p class="eyebrow">Artist, writer &amp; filmmaker</p>
     </div>
   </div>
 </section>
 
 <section class="work-section" id="work" aria-labelledby="work-title">
   <div class="section-heading">
-    <h2 id="work-title">Selected work</h2>
-    <a class="text-action" href="{{ '/archive.html' | relative_url }}">View archive <span aria-hidden="true">→</span></a>
+    <h2 id="work-title">Showcase</h2>
   </div>
-  <div class="work-grid">
+  <div class="work-list">
     {% for project in site.data.projects %}
-      {% include work-card.html project=project featured=forloop.first %}
+    {% include work-card.html project=project %}
     {% endfor %}
   </div>
 </section>
 
 <section class="contact-strip" aria-labelledby="contact-title">
-  <h2 id="contact-title">Get in touch</h2>
-  <a class="button button-secondary" href="{{ '/contact.html' | relative_url }}">Contact Helen <span aria-hidden="true">→</span></a>
+  <h2 id="contact-title">Feel free to contact me</h2>
+  <a class="button button-secondary" href="{{ '/contact.html' | relative_url }}">Get in touch <span
+      aria-hidden="true">→</span></a>
 </section>
